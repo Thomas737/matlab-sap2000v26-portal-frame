@@ -1,0 +1,1 @@
+The objective of this report is to perform detailed analysis and design of a pitched roof portal frame, using linear elastic analysis (LEA) and geometrically non-linear analysis (GNA) in SAP2000v26. This is the MATLAB program which generates the structure based on parameterised inputs.
